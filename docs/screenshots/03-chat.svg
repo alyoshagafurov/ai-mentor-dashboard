@@ -1,0 +1,59 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d14"/><stop offset="1" stop-color="#10101c"/></linearGradient>
+    <linearGradient id="btn3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#c45cff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg3)"/>
+
+  <!-- app sidebar -->
+  <rect x="0" y="0" width="248" height="800" fill="#ffffff" fill-opacity="0.02" stroke="#ffffff" stroke-opacity="0.06"/>
+  <rect x="24" y="28" width="22" height="22" rx="7" fill="url(#btn3)"/>
+  <text x="54" y="44" fill="#fff" font-size="15" font-weight="600">AI <tspan fill="#a78bff">Mentor</tspan></text>
+  <text x="44" y="120" fill="#9a9ab0" font-size="13">▦  Dashboard</text>
+  <rect x="20" y="138" width="208" height="40" rx="11" fill="#7c5cff" fill-opacity="0.12" stroke="#7c5cff" stroke-opacity="0.25"/>
+  <text x="44" y="163" fill="#cfc6ff" font-size="13" font-weight="500">◍  AI Chat</text>
+
+  <!-- chat history -->
+  <rect x="248" y="0" width="272" height="800" fill="#ffffff" fill-opacity="0.015" stroke="#ffffff" stroke-opacity="0.06"/>
+  <rect x="268" y="20" width="232" height="40" rx="11" fill="url(#btn3)"/><text x="316" y="45" fill="#fff" font-size="13" font-weight="600">+  New conversation</text>
+  <rect x="268" y="72" width="232" height="36" rx="10" fill="#ffffff" fill-opacity="0.04"/><text x="290" y="95" fill="#7a7a90" font-size="12">⌕  Search chats…</text>
+  <rect x="260" y="124" width="248" height="58" rx="10" fill="#7c5cff" fill-opacity="0.1"/>
+  <text x="284" y="148" fill="#e5e5ee" font-size="12.5" font-weight="500">Debug this Python error</text>
+  <text x="284" y="166" fill="#7a7a90" font-size="10.5">Great question — let's break this…</text>
+  <text x="284" y="212" fill="#cfcfdd" font-size="12.5">Help me learn system design</text>
+  <text x="284" y="230" fill="#7a7a90" font-size="10.5">Use a layered architecture…</text>
+  <text x="284" y="270" fill="#cfcfdd" font-size="12.5">Career growth roadmap</text>
+  <text x="284" y="312" fill="#cfcfdd" font-size="12.5">Scaling a FastAPI backend</text>
+
+  <!-- conversation -->
+  <text x="544" y="40" fill="#f4f4f8" font-size="13" font-weight="600">Debug this Python error</text>
+  <line x1="520" y1="60" x2="1280" y2="60" stroke="#ffffff" stroke-opacity="0.06"/>
+
+  <!-- user bubble -->
+  <rect x="820" y="92" width="360" height="40" rx="14" fill="#7c5cff"/>
+  <text x="844" y="117" fill="#fff" font-size="13">How do I write a clean FastAPI endpoint?</text>
+
+  <!-- assistant bubble -->
+  <circle cx="556" cy="172" r="16" fill="url(#btn3)"/><text x="550" y="177" fill="#fff" font-size="12">✦</text>
+  <rect x="584" y="156" width="560" height="380" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="608" y="190" fill="#d7d7e2" font-size="13">Great question — here's a clean, production-minded way:</text>
+  <!-- code block -->
+  <rect x="608" y="210" width="512" height="180" rx="10" fill="#11111b" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="608" y1="238" x2="1120" y2="238" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="624" y="230" fill="#8a8a9e" font-size="10">python</text>
+  <text x="1070" y="230" fill="#8a8a9e" font-size="10">⧉ Copy</text>
+  <text x="624" y="262" fill="#c792ea" font-size="11.5" font-family="monospace">from <tspan fill="#82aaff">fastapi</tspan> import APIRouter</text>
+  <text x="624" y="284" fill="#c3e88d" font-size="11.5" font-family="monospace">router = APIRouter(prefix="/items")</text>
+  <text x="624" y="312" fill="#82aaff" font-size="11.5" font-family="monospace">@router.get("/{item_id}")</text>
+  <text x="624" y="334" fill="#c792ea" font-size="11.5" font-family="monospace">async def <tspan fill="#82aaff">read_item</tspan>(item_id: str):</text>
+  <text x="648" y="356" fill="#89ddff" font-size="11.5" font-family="monospace">return await repo.get(item_id)</text>
+  <text x="608" y="424" fill="#f4f4f8" font-size="13" font-weight="600">Why this works</text>
+  <text x="608" y="450" fill="#9a9ab0" font-size="12">•  The route stays thin — logic lives in the repository.</text>
+  <text x="608" y="474" fill="#9a9ab0" font-size="12">•  Dependencies are injected, making testing trivial.</text>
+  <text x="608" y="498" fill="#9a9ab0" font-size="12">•  Errors are explicit and typed.</text>
+
+  <!-- composer -->
+  <rect x="584" y="720" width="560" height="56" rx="16" fill="#15151f" stroke="#7c5cff" stroke-opacity="0.35"/>
+  <text x="610" y="753" fill="#7a7a90" font-size="13">Ask your AI mentor anything…</text>
+  <rect x="1096" y="732" width="36" height="36" rx="11" fill="url(#btn3)"/><text x="1109" y="755" fill="#fff" font-size="16">↑</text>
+</svg>

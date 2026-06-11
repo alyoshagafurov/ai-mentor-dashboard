@@ -1,0 +1,91 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d14"/><stop offset="1" stop-color="#10101c"/></linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bff"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0.5"/></linearGradient>
+    <linearGradient id="btn4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#c45cff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg4)"/>
+  <rect x="0" y="0" width="248" height="800" fill="#ffffff" fill-opacity="0.02" stroke="#ffffff" stroke-opacity="0.06"/>
+  <rect x="24" y="28" width="22" height="22" rx="7" fill="url(#btn4)"/>
+  <text x="54" y="44" fill="#fff" font-size="15" font-weight="600">AI <tspan fill="#a78bff">Mentor</tspan></text>
+  <text x="44" y="120" fill="#9a9ab0" font-size="13">▦  Dashboard</text>
+  <text x="44" y="158" fill="#9a9ab0" font-size="13">◍  AI Chat</text>
+  <rect x="20" y="176" width="208" height="40" rx="11" fill="#7c5cff" fill-opacity="0.12" stroke="#7c5cff" stroke-opacity="0.25"/>
+  <text x="44" y="201" fill="#cfc6ff" font-size="13" font-weight="500">🛡  Admin</text>
+
+  <text x="280" y="56" fill="#f4f4f8" font-size="22" font-weight="600">Admin console</text>
+  <rect x="470" y="38" width="44" height="22" rx="11" fill="#7c5cff" fill-opacity="0.2"/><text x="480" y="53" fill="#cfc6ff" font-size="10">Live</text>
+
+  <!-- KPIs -->
+  <g>
+    <rect x="280" y="92" width="232" height="110" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="304" y="170" fill="#fff" font-size="26" font-weight="700">2,418</text><text x="304" y="190" fill="#8a8a9e" font-size="12">Total users</text>
+    <rect x="452" y="112" width="44" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="461" y="127" fill="#4ade80" font-size="10">+9%</text>
+  </g>
+  <g>
+    <rect x="524" y="92" width="232" height="110" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="548" y="170" fill="#fff" font-size="26" font-weight="700">$47.2K</text><text x="548" y="190" fill="#8a8a9e" font-size="12">Monthly revenue</text>
+    <rect x="696" y="112" width="48" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="705" y="127" fill="#4ade80" font-size="10">+12%</text>
+  </g>
+  <g>
+    <rect x="768" y="92" width="232" height="110" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="792" y="170" fill="#fff" font-size="26" font-weight="700">684</text><text x="792" y="190" fill="#8a8a9e" font-size="12">Active today</text>
+    <rect x="940" y="112" width="44" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="949" y="127" fill="#4ade80" font-size="10">+8%</text>
+  </g>
+  <g>
+    <rect x="1012" y="92" width="244" height="110" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="1036" y="170" fill="#fff" font-size="26" font-weight="700">1.2M</text><text x="1036" y="190" fill="#8a8a9e" font-size="12">Total messages</text>
+    <rect x="1196" y="112" width="48" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="1205" y="127" fill="#4ade80" font-size="10">+23%</text>
+  </g>
+
+  <!-- bar chart -->
+  <rect x="280" y="222" width="640" height="280" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="304" y="254" fill="#f4f4f8" font-size="14" font-weight="600">New sign-ups</text>
+  <text x="304" y="274" fill="#8a8a9e" font-size="11">Last 14 days</text>
+  <g fill="url(#bar4)">
+    <rect x="320" y="420" width="24" height="60" rx="5"/><rect x="364" y="400" width="24" height="80" rx="5"/>
+    <rect x="408" y="430" width="24" height="50" rx="5"/><rect x="452" y="380" width="24" height="100" rx="5"/>
+    <rect x="496" y="410" width="24" height="70" rx="5"/><rect x="540" y="350" width="24" height="130" rx="5"/>
+    <rect x="584" y="392" width="24" height="88" rx="5"/><rect x="628" y="332" width="24" height="148" rx="5"/>
+    <rect x="672" y="372" width="24" height="108" rx="5"/><rect x="716" y="408" width="24" height="72" rx="5"/>
+    <rect x="760" y="360" width="24" height="120" rx="5"/><rect x="804" y="396" width="24" height="84" rx="5"/>
+    <rect x="848" y="342" width="24" height="138" rx="5"/><rect x="892" y="386" width="20" height="94" rx="5"/>
+  </g>
+
+  <!-- plan donut -->
+  <rect x="936" y="222" width="320" height="280" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="960" y="254" fill="#f4f4f8" font-size="14" font-weight="600">Plan distribution</text>
+  <circle cx="1020" cy="380" r="52" fill="none" stroke="#7c5cff" stroke-width="18" stroke-dasharray="150 177"/>
+  <circle cx="1020" cy="380" r="52" fill="none" stroke="#19b6c9" stroke-width="18" stroke-dasharray="90 237" stroke-dashoffset="-150"/>
+  <circle cx="1020" cy="380" r="52" fill="none" stroke="#34d399" stroke-width="18" stroke-dasharray="60 267" stroke-dashoffset="-240"/>
+  <text x="1130" y="360" fill="#9a9ab0" font-size="11">● Pro</text>
+  <text x="1130" y="385" fill="#9a9ab0" font-size="11">● Free</text>
+  <text x="1130" y="410" fill="#9a9ab0" font-size="11">● Enterprise</text>
+
+  <!-- users table -->
+  <rect x="280" y="522" width="976" height="258" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="304" y="554" fill="#f4f4f8" font-size="14" font-weight="600">Recent users</text>
+  <line x1="304" y1="578" x2="1232" y2="578" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="304" y="600" fill="#6a6a80" font-size="10" letter-spacing="1">USER</text>
+  <text x="620" y="600" fill="#6a6a80" font-size="10" letter-spacing="1">PLAN</text>
+  <text x="760" y="600" fill="#6a6a80" font-size="10" letter-spacing="1">STATUS</text>
+  <text x="940" y="600" fill="#6a6a80" font-size="10" letter-spacing="1">JOINED</text>
+  <g font-size="12.5">
+    <circle cx="318" cy="630" r="13" fill="#7c5cff" fill-opacity="0.3"/><text x="344" y="628" fill="#e5e5ee">Sarah Chen</text><text x="344" y="642" fill="#7a7a90" font-size="10">sarah.chen@example.com</text>
+    <rect x="620" y="620" width="44" height="20" rx="10" fill="#7c5cff" fill-opacity="0.2"/><text x="630" y="634" fill="#cfc6ff" font-size="10">Pro</text>
+    <circle cx="766" cy="630" r="4" fill="#4ade80"/><text x="778" y="634" fill="#9a9ab0" font-size="11">Active</text>
+    <text x="940" y="634" fill="#9a9ab0" font-size="11">2 days ago</text>
+  </g>
+  <g font-size="12.5">
+    <circle cx="318" cy="678" r="13" fill="#19b6c9" fill-opacity="0.3"/><text x="344" y="676" fill="#e5e5ee">Aisha Patel</text><text x="344" y="690" fill="#7a7a90" font-size="10">aisha.patel@example.com</text>
+    <rect x="620" y="668" width="78" height="20" rx="10" fill="#34d399" fill-opacity="0.18"/><text x="630" y="682" fill="#6ee7b7" font-size="10">Enterprise</text>
+    <circle cx="766" cy="678" r="4" fill="#4ade80"/><text x="778" y="682" fill="#9a9ab0" font-size="11">Active</text>
+    <text x="940" y="682" fill="#9a9ab0" font-size="11">5 days ago</text>
+  </g>
+  <g font-size="12.5">
+    <circle cx="318" cy="726" r="13" fill="#f25fb0" fill-opacity="0.3"/><text x="344" y="724" fill="#e5e5ee">David Kim</text><text x="344" y="738" fill="#7a7a90" font-size="10">david.kim@example.com</text>
+    <rect x="620" y="716" width="48" height="20" rx="10" fill="#ffffff" fill-opacity="0.08"/><text x="630" y="730" fill="#cfcfdd" font-size="10">Free</text>
+    <circle cx="766" cy="726" r="4" fill="#6a6a80"/><text x="778" y="730" fill="#9a9ab0" font-size="11">Inactive</text>
+    <text x="940" y="730" fill="#9a9ab0" font-size="11">1 week ago</text>
+  </g>
+</svg>

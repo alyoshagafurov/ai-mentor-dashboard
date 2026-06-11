@@ -1,0 +1,64 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0d14"/>
+      <stop offset="1" stop-color="#10101c"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.2" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.15" r="0.5">
+      <stop offset="0" stop-color="#19b6c9" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#19b6c9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bff"/>
+      <stop offset="0.6" stop-color="#7ad7e6"/>
+      <stop offset="1" stop-color="#7ef0c0"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#c45cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#glow1)"/>
+  <rect width="1280" height="800" fill="url(#glow2)"/>
+
+  <!-- navbar -->
+  <rect x="160" y="28" width="960" height="56" rx="16" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="184" y="46" width="20" height="20" rx="6" fill="url(#btn)"/>
+  <text x="214" y="61" fill="#ffffff" font-size="15" font-weight="600">AI <tspan fill="#a78bff">Mentor</tspan></text>
+  <text x="520" y="61" fill="#9a9ab0" font-size="13">Features    Product    Pricing    Reviews</text>
+  <rect x="1000" y="42" width="96" height="28" rx="9" fill="url(#btn)"/>
+  <text x="1018" y="60" fill="#ffffff" font-size="12" font-weight="600">Get started</text>
+
+  <!-- announcement pill -->
+  <rect x="470" y="150" width="340" height="34" rx="17" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="500" y="172" fill="#b9b9cc" font-size="12">✦  Introducing AI Mentor 2.0 — real-time coaching</text>
+
+  <!-- headline -->
+  <text x="640" y="290" text-anchor="middle" fill="#f4f4f8" font-size="68" font-weight="700">Your personal <tspan fill="url(#grad)">AI mentor</tspan></text>
+  <text x="640" y="362" text-anchor="middle" fill="#f4f4f8" font-size="68" font-weight="700">for relentless growth</text>
+  <text x="640" y="412" text-anchor="middle" fill="#9a9ab0" font-size="19">Beautiful analytics, an intelligent chat mentor, and a dashboard</text>
+  <text x="640" y="440" text-anchor="middle" fill="#9a9ab0" font-size="19">that makes progress feel inevitable.</text>
+
+  <!-- CTAs -->
+  <rect x="500" y="478" width="160" height="52" rx="14" fill="url(#btn)"/>
+  <text x="580" y="510" text-anchor="middle" fill="#fff" font-size="15" font-weight="600">Start free trial  →</text>
+  <rect x="676" y="478" width="150" height="52" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="751" y="510" text-anchor="middle" fill="#e5e5ee" font-size="15" font-weight="600">▷  Watch demo</text>
+
+  <!-- product preview frame -->
+  <rect x="290" y="588" width="700" height="220" rx="18" fill="#13131f" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="316" cy="612" r="5" fill="#ff5f57"/><circle cx="334" cy="612" r="5" fill="#febc2e"/><circle cx="352" cy="612" r="5" fill="#28c840"/>
+  <rect x="316" y="636" width="120" height="150" rx="10" fill="#191926"/>
+  <g>
+    <rect x="452" y="636" width="160" height="58" rx="10" fill="#191926"/><text x="468" y="660" fill="#8a8a9e" font-size="10">MESSAGES</text><text x="468" y="684" fill="#fff" font-size="20" font-weight="700">12.4K</text>
+    <rect x="624" y="636" width="160" height="58" rx="10" fill="#191926"/><text x="640" y="660" fill="#8a8a9e" font-size="10">SESSIONS</text><text x="640" y="684" fill="#fff" font-size="20" font-weight="700">342</text>
+    <rect x="796" y="636" width="160" height="58" rx="10" fill="#191926"/><text x="812" y="660" fill="#8a8a9e" font-size="10">STREAK</text><text x="812" y="684" fill="#fff" font-size="20" font-weight="700">27d</text>
+  </g>
+  <rect x="452" y="706" width="504" height="80" rx="10" fill="#191926"/>
+  <polyline points="470,776 520,758 560,766 610,740 660,748 710,720 760,730 810,704 860,712 910,690 940,700" fill="none" stroke="#a78bff" stroke-width="2.5"/>
+</svg>

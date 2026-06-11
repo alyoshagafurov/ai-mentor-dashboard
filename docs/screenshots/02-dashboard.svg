@@ -1,0 +1,88 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d14"/><stop offset="1" stop-color="#10101c"/></linearGradient>
+    <radialGradient id="g2a" cx="0.15" cy="0.1" r="0.5"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.25"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="btn2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#c45cff"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c5cff" stop-opacity="0.5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg2)"/>
+  <rect width="1280" height="800" fill="url(#g2a)"/>
+
+  <!-- sidebar -->
+  <rect x="0" y="0" width="248" height="800" fill="#ffffff" fill-opacity="0.02" stroke="#ffffff" stroke-opacity="0.06"/>
+  <rect x="24" y="28" width="22" height="22" rx="7" fill="url(#btn2)"/>
+  <text x="54" y="44" fill="#fff" font-size="15" font-weight="600">AI <tspan fill="#a78bff">Mentor</tspan></text>
+  <text x="28" y="96" fill="#6a6a80" font-size="10" font-weight="600" letter-spacing="1">WORKSPACE</text>
+  <rect x="20" y="108" width="208" height="40" rx="11" fill="#7c5cff" fill-opacity="0.12" stroke="#7c5cff" stroke-opacity="0.25"/>
+  <text x="44" y="133" fill="#cfc6ff" font-size="13" font-weight="500">▦  Dashboard</text>
+  <text x="44" y="178" fill="#9a9ab0" font-size="13">◌  AI Chat</text>
+  <text x="44" y="216" fill="#9a9ab0" font-size="13">○  Profile</text>
+  <rect x="20" y="720" width="208" height="56" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+  <circle cx="46" cy="748" r="14" fill="#7c5cff" fill-opacity="0.3"/><text x="40" y="752" fill="#cfc6ff" font-size="11">JR</text>
+  <text x="70" y="744" fill="#e5e5ee" font-size="12" font-weight="500">Jordan Rivera</text>
+  <text x="70" y="760" fill="#7a7a90" font-size="10">demo@aimentor.app</text>
+
+  <!-- topbar -->
+  <rect x="248" y="0" width="1032" height="64" fill="#ffffff" fill-opacity="0.02" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="280" y="40" fill="#f4f4f8" font-size="16" font-weight="600">Dashboard</text>
+
+  <!-- greeting -->
+  <text x="280" y="116" fill="#f4f4f8" font-size="24" font-weight="600">Good afternoon, Jordan 👋</text>
+  <text x="280" y="142" fill="#9a9ab0" font-size="13">Here's what's happening with your growth today.</text>
+  <rect x="1090" y="96" width="166" height="40" rx="11" fill="url(#btn2)"/><text x="1112" y="121" fill="#fff" font-size="13" font-weight="600">✦ New mentor session</text>
+
+  <!-- stat cards -->
+  <g>
+    <rect x="280" y="172" width="232" height="120" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <rect x="248" y="0" width="0" height="0"/>
+    <text x="304" y="262" fill="#fff" font-size="28" font-weight="700">12.4K</text><text x="304" y="282" fill="#8a8a9e" font-size="12">Total messages</text>
+    <rect x="280" y="252" width="232" height="0"/>
+    <rect x="304" y="192" width="40" height="40" rx="11" fill="#1d1d2b"/>
+    <rect x="452" y="192" width="44" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="462" y="207" fill="#4ade80" font-size="10">+18%</text>
+  </g>
+  <g>
+    <rect x="524" y="172" width="232" height="120" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="548" y="262" fill="#fff" font-size="28" font-weight="700">342</text><text x="548" y="282" fill="#8a8a9e" font-size="12">Active sessions</text>
+    <rect x="548" y="192" width="40" height="40" rx="11" fill="#1d1d2b"/>
+    <rect x="696" y="192" width="44" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="706" y="207" fill="#4ade80" font-size="10">+12%</text>
+  </g>
+  <g>
+    <rect x="768" y="172" width="232" height="120" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="792" y="262" fill="#fff" font-size="28" font-weight="700">1.2M</text><text x="792" y="282" fill="#8a8a9e" font-size="12">Tokens used</text>
+    <rect x="792" y="192" width="40" height="40" rx="11" fill="#1d1d2b"/>
+    <rect x="940" y="192" width="44" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="950" y="207" fill="#4ade80" font-size="10">+24%</text>
+  </g>
+  <g>
+    <rect x="1012" y="172" width="244" height="120" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="1036" y="262" fill="#fff" font-size="28" font-weight="700">27d</text><text x="1036" y="282" fill="#8a8a9e" font-size="12">Day streak</text>
+    <rect x="1036" y="192" width="40" height="40" rx="11" fill="#1d1d2b"/>
+    <rect x="1196" y="192" width="36" height="22" rx="11" fill="#22c55e" fill-opacity="0.15"/><text x="1205" y="207" fill="#4ade80" font-size="10">+3</text>
+  </g>
+
+  <!-- activity chart -->
+  <rect x="280" y="312" width="640" height="300" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="304" y="344" fill="#f4f4f8" font-size="14" font-weight="600">Activity overview</text>
+  <text x="304" y="364" fill="#8a8a9e" font-size="11">Messages exchanged over the last 14 days</text>
+  <path d="M304,560 L344,520 L384,538 L424,486 L464,500 L504,452 L544,470 L584,430 L624,448 L664,408 L704,430 L744,400 L784,420 L824,388 L880,372 L880,584 L304,584 Z" fill="url(#area)"/>
+  <polyline points="304,560 344,520 384,538 424,486 464,500 504,452 544,470 584,430 624,448 664,408 704,430 744,400 784,420 824,388 880,372" fill="none" stroke="#a78bff" stroke-width="2.5"/>
+
+  <!-- donut -->
+  <rect x="936" y="312" width="320" height="300" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="960" y="344" fill="#f4f4f8" font-size="14" font-weight="600">Focus areas</text>
+  <circle cx="1030" cy="470" r="58" fill="none" stroke="#7c5cff" stroke-width="20" stroke-dasharray="120 245"/>
+  <circle cx="1030" cy="470" r="58" fill="none" stroke="#19b6c9" stroke-width="20" stroke-dasharray="80 285" stroke-dashoffset="-120"/>
+  <circle cx="1030" cy="470" r="58" fill="none" stroke="#34d399" stroke-width="20" stroke-dasharray="65 300" stroke-dashoffset="-200"/>
+  <text x="1030" y="468" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">14</text>
+  <text x="1030" y="486" text-anchor="middle" fill="#8a8a9e" font-size="10">sessions</text>
+  <text x="1130" y="442" fill="#9a9ab0" font-size="11">● Python</text>
+  <text x="1130" y="470" fill="#9a9ab0" font-size="11">● System Design</text>
+  <text x="1130" y="498" fill="#9a9ab0" font-size="11">● Frontend</text>
+
+  <!-- bottom row -->
+  <rect x="280" y="632" width="640" height="150" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="304" y="664" fill="#f4f4f8" font-size="14" font-weight="600">Recent activity</text>
+  <rect x="936" y="632" width="320" height="150" rx="14" fill="#15151f" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="960" y="664" fill="#f4f4f8" font-size="14" font-weight="600">Usage this month</text>
+  <rect x="960" y="690" width="272" height="6" rx="3" fill="#26263a"/><rect x="960" y="690" width="170" height="6" rx="3" fill="#7c5cff"/>
+  <rect x="960" y="726" width="272" height="6" rx="3" fill="#26263a"/><rect x="960" y="726" width="110" height="6" rx="3" fill="#7c5cff"/>
+</svg>
